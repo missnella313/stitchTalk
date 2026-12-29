@@ -1,0 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain HTML/CSS site: no framework, package manager or Node version needed.
+# index.html and its stylesheet load images from their own folder, but the images
+# are stored in "stitchtalk pic", so the build copies both folders into dist.
+[build]
+  command = "mkdir -p dist && cp -R 'stitch talk project/.' dist/ && cp -R 'stitchtalk pic/.' dist/"
+  publish = "dist"
